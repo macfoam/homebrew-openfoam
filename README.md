@@ -2,6 +2,10 @@
 
 # macfoam Homebrew tap
 
+[![Homebrew install test](https://img.shields.io/github/actions/workflow/status/macfoam/homebrew-openfoam/test.yml?branch=main&label=homebrew%20install)](https://github.com/macfoam/homebrew-openfoam/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/macfoam/macfoam?include_prereleases&label=release)](https://github.com/macfoam/macfoam/releases)
+[![Downloads](https://img.shields.io/github/downloads/macfoam/macfoam/total)](https://github.com/macfoam/macfoam/releases)
+
 Installs [OpenFOAM 14](https://openfoam.org) from the OpenFOAM Foundation as a native macOS app. Built from [macfoam/macfoam](https://github.com/macfoam/macfoam), which is **experimental**: read its status and limitations first.
 
 You need an Apple silicon Mac with macOS 15 Sequoia or later.
