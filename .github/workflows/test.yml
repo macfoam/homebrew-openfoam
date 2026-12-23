@@ -20,6 +20,13 @@ jobs:
           ln -s "$PWD" "$(brew --repository)/Library/Taps/macfoam/homebrew-openfoam"
           brew trust macfoam/openfoam || true
       - run: brew style macfoam/openfoam
-      - run: brew install --cask macfoam/openfoam/openfoam@14
-      - run: openfoam14 /Volumes/OpenFOAM-14/test.sh
-      - run: brew uninstall --cask openfoam@14
+      - name: Install, test and remove every version
+        run: |
+          for cask in Casks/openfoam@*.rb; do
+            v=$(basename "$cask" .rb); v=${v#openfoam@}
+            echo "::group::OpenFOAM $v"
+            brew install --cask "macfoam/openfoam/openfoam@$v"
+            "openfoam$v" "/Volumes/OpenFOAM-$v/test.sh"
+            brew uninstall --cask "openfoam@$v"
+            echo "::endgroup::"
+          done
