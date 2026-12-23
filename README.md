@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/macfoam/macfoam/main/images/logo.svg" width="120" alt="">
+
 # macfoam Homebrew tap
 
 Installs [OpenFOAM 14](https://openfoam.org) from the OpenFOAM Foundation as a native macOS app. Built from [macfoam/macfoam](https://github.com/macfoam/macfoam), which is **experimental**: read its status and limitations first.
