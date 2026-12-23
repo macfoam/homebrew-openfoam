@@ -10,6 +10,20 @@ You need an Apple silicon Mac with macOS 15 Sequoia or later.
 brew install macfoam/openfoam/openfoam@14
 ```
 
-Start a session with `openfoam14`, or run a single command with `openfoam14 blockMesh`.
+Open the **OpenFOAM-14** app or type `openfoam14` to start a session, or run a single command with `openfoam14 blockMesh`.
+
+- Update: `brew update && brew upgrade --cask openfoam@14`
+- Remove: `brew uninstall --cask openfoam@14`
+
+## Homebrew messages
+
+**"Not upgrading openfoam@14, the latest version is already installed"**: you are up to date, and there is nothing left to do.
+
+**"The following taps are not trusted"**: Homebrew ignores third-party taps until you approve them. Installing with the full name above needs no extra step for this one. If the warning lists other taps, they are ones you added earlier, and it does not affect OpenFOAM. For each of them:
+
+- Still in use: run the `brew trust` command that Homebrew prints, or its packages get no updates.
+- No longer needed: uninstall its packages, then run `brew untap <user>/<tap>`.
+
+## Other OpenFOAM versions
 
 It installs next to [OpenFOAM.app](https://github.com/gerlero/openfoam-app), which provides the separate openfoam.com versions and the `openfoam` command. This tap follows the design of [its tap](https://github.com/gerlero/homebrew-openfoam).
