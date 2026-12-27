@@ -1,6 +1,6 @@
 cask "openfoam@14" do
-  version "0.14.1"
-  sha256 "aa717c84f0ed8d08cee2df3964a6880d78eb2abc5a06a08999023d4e709fc7e5"
+  version "0.14.2"
+  sha256 "f97790b786fce23da2004dcbcd39b5a4169b593fe596293a0ca3dd05e4c64a8d"
 
   url "https://github.com/macfoam/macfoam/releases/download/v#{version}/openfoam14-app.zip"
   name "OpenFOAM 14"
