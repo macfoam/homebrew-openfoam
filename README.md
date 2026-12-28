@@ -18,6 +18,12 @@
     brew install macfoam/openfoam/openfoam@14
     ```
 
+- `gpusimplefoam`: **[gpuSimpleFoam](https://github.com/macfoam/gpuSimpleFoam)** (experimental), a steady flow solver for OpenFOAM 14 that runs on the Mac's GPU
+
+    ```sh
+    brew install macfoam/openfoam/openfoam@14 macfoam/openfoam/gpusimplefoam
+    ```
+
 ## Questions
 
 <details><summary><b>How do I update or uninstall it?</b></summary>

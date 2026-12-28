@@ -30,3 +30,9 @@ jobs:
             brew uninstall --cask "openfoam@$v"
             echo "::endgroup::"
           done
+      # The runner's GPU is not used: this shows that the solver still loads with the current OpenFOAM
+      - name: Install, start and remove the GPU solver
+        run: |
+          brew install --cask macfoam/openfoam/openfoam@14 macfoam/openfoam/gpusimplefoam
+          openfoam14 gpuSimpleFoam -help
+          brew uninstall --cask gpusimplefoam openfoam@14
